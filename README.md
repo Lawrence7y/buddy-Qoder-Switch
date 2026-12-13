@@ -1,3 +1,7 @@
+> **🗄 已归档（2026-12）/ Archived**
+> 2026-10 阶段性源码快照，因强依赖第三方客户端登录态且不再跟进上游变更，现予归档。
+> _A point-in-time source snapshot from Oct 2026. It depends on third-party client login state and no longer tracks upstream changes, so it is archived._
+
 <p align="center">
   <img src="public/icon-transparent.png" alt="Buddy Switch 图标" width="120" />
 </p>
